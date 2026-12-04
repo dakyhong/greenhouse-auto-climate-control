@@ -30,8 +30,8 @@ LED_BLUE_BELOW_PIN = "P16_2"
 LED_GREEN_IN_RANGE_PIN = "P16_3"
 LED_RED_ABOVE_PIN = "P16_4"
 
-TEMP_MIN_C = 21.5
-TEMP_MAX_C = 22.0
+TEMP_MIN_C = 19
+TEMP_MAX_C = 23
 
 # Assumes active-high MOSFET inputs and LEDs. Swap these values for active-low wiring.
 OUTPUT_ON = 1
